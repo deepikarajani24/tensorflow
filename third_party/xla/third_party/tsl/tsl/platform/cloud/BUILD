@@ -135,6 +135,7 @@ cc_library(
         "//tsl/profiler/lib:traceme",
         "@com_google_absl//absl/base:core_headers",
         "@com_google_absl//absl/status",
+        "@com_google_absl//absl/time",
         "@com_google_absl//absl/strings",
         "@jsoncpp_git//:jsoncpp",
     ],
@@ -385,7 +386,7 @@ tsl_cc_test(
 
 tsl_cc_test(
     name = "gcs_file_system_test",
-    size = "small",
+    size = "medium",
     srcs = ["gcs_file_system_test.cc"],
     deps = [
         ":gcs_file_system",
@@ -399,6 +400,7 @@ tsl_cc_test(
         "//tsl/platform:test_main",
         "//tsl/profiler/backends/cpu:traceme_recorder_impl",
         "//tsl/profiler/utils:time_utils_impl",
+        "@com_google_absl//absl/status"
     ],
 )
 
